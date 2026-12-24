@@ -26,15 +26,15 @@
 <img src = "https://profile-counter.glitch.me/{aomta}/count.svg"/>
 
 pacman animation-->
-<picture>
+<!--picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aomta/aomta/output/pacman-contribution-graph-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aomta/aomta/output/pacman-contribution-graph.svg">
   <img src="https://raw.githubusercontent.com/aomta/aomta/output/pacman.svg" alt="Pacman Animation" />
-</picture>
+</picture-->
 
 <p align="center">
-<!--<img src="https://www.gitskins.com/api/section/heatmap?username=aomta&theme=github-dark&style=jet&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F192503957%3Fv%3D4&v=showcase-heatmap-3" alt="aomta heatmap visual" />
-<br>
+<p>
+  <a href="https://github.com/aomta"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=aomta&amp;skin=blueprint-cad&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-activity?username=aomta&amp;skin=blueprint-cad&amp;mode=light" alt="aomta's contribution space shooter" width="100%"></picture></a>
 </p>
 
 <div align="center">-->
